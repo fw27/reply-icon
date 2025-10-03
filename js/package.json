@@ -1,0 +1,14 @@
+{
+  "private": true,
+  "name": "@flarum/reply-icon",
+  "dependencies": {
+    "flarum-webpack-config": "^2.0.0",
+    "webpack": "^5.76.0",
+    "webpack-cli": "^4.6.0"
+  },
+  "scripts": {
+    "dev": "webpack --mode=development --watch",
+    "build": "webpack --mode=production",
+    "analyze": "ANALYZER=true npm run build"
+  }
+}

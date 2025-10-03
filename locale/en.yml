@@ -1,0 +1,8 @@
+reply-icon:
+  admin:
+    settings:
+      default_icon_label: Default Reply Button Icon
+      default_icon_help: FontAwesome 6 icon class for reply buttons (e.g., fas fa-reply, far fa-comment)
+  forum:
+    post:
+      reply_link: Reply

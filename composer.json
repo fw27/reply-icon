@@ -1,0 +1,27 @@
+{
+  "name": "flarum/reply-icon",
+  "version": "1.0.0",
+  "description": "Adds FontAwesome icons to reply buttons",
+  "type": "flarum-extension",
+  "license": "MIT",
+  "require": {
+    "flarum/core": "^1.8.0",
+    "flarum/mentions": "*"
+  },
+  "extra": {
+    "flarum-extension": {
+      "title": "Reply Icon",
+      "category": "feature",
+      "icon": {
+        "name": "fas fa-reply",
+        "backgroundColor": "#3498db",
+        "color": "#fff"
+      }
+    }
+  },
+  "autoload": {
+    "psr-4": {
+      "Flarum\\ReplyIcon\\": "src/"
+    }
+  }
+}
